@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --ink:#102b4e;
   --ink-soft:#294766;
   --muted:#60758b;
@@ -551,7 +551,7 @@ h3 {
   font-size:1.4rem
 }
 .faq-item[open] summary::after {
-  content:'−'
+  content:'âˆ’'
 }
 .faq-item p {
   margin:0;
@@ -763,7 +763,12 @@ h3 {
   padding:4rem 0 1.5rem
 }
 .site-footer .brand-logo {
-  filter:grayscale(1) brightness(0) invert(1)
+  width:210px;
+  filter:none;
+  background:#f7f9fa;
+  padding:8px;
+  border-radius:10px;
+  box-shadow:0 5px 18px rgba(0,0,0,.2)
 }
 .footer-grid {
   display:grid;
